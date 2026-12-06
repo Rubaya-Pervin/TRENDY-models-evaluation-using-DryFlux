@@ -5,6 +5,7 @@ This repository contains the scripts associated with Pervin et al. "Importance o
 ## Files and Folders
 
 code: code used in the analysis
+
   Fig_1.py: Reads climate data crujra_halfdeg_v2.3_1970-2021.nc file, Aridity index, uses study area mask to create figure 1
   
   Fig_2&3_S4_Table2.py: Read aridity index, DryFlux, and TRENDY files, apply crop mask, create Figures 2, 3, and Table 4. Also generate figure S2: a ridgeline plot of the Kernel Density Estimates
