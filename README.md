@@ -17,3 +17,5 @@ This repository contains the scripts associated with Pervin et al. "Importance o
 - **Fig_6.py:** Generates scatter plots using TRENDY GPP and PFTs, DryFlux GPP, and MODIS VCF and RAP fractional cover data.
 
 - **Fig_7&8_S3.py:** Processes TRENDY model, GFED5, and FireCCI burnt area data and generates maps and plots of burnt area data.
+
+- **Fig_S2.py:** Processes TRENDY and DryFlux GPP and generates supplementary figure 2: mean GPP plot.
